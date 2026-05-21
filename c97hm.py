@@ -1,0 +1,11 @@
+print("my daily routine")
+print("i wake up at 7:30 am")
+print("i go to school at 8:40 am")
+print("i come back home from school at 3:00pm")
+print("i study at 4:00pm")
+print("i go to the park at 5:00pm")
+print("i eat dinner at 7:30 pm")
+print("i go to sleep at 8:30 pm")
+studyperday= int(input("how many hours do you study per day ?"))
+studyperweek=studyperday * 7 
+print("you study", studyperweek, "hours per week")
